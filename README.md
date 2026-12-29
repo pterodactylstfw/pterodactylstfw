@@ -1,6 +1,6 @@
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="assets/nyan-dark.svg">
-<img src="assets/nyan-light.svg" alt="Raul Constantin. Full-stack web apps, native macOS tools and the occasional board game." width="100%">
+<source media="(prefers-color-scheme: dark)" srcset="assets/nyan2-dark.svg">
+<img src="assets/nyan2-light.svg" alt="Raul Constantin. Applied Computer Science Student @ UniTBv. Always learning and building." width="100%">
 </picture>
 
 ## Hi there 👋
