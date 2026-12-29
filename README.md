@@ -22,14 +22,14 @@ A macOS app that brings Chrome Web Store extensions to Safari in one click.
 Ride booking and fleet management, with its own C++ routing engine.
 </td>
 <td width="33%" valign="top">
-<a href="https://github.com/pterodactylstfw/V2X-Intersection-Safety-Agent"><img src="assets/v2x.png" alt="Simulated cars and an ambulance crossing connected intersections"></a><br>
-<a href="https://github.com/pterodactylstfw/V2X-Intersection-Safety-Agent"><b>V2X Intersection Safety Agent</b></a><br>
-🥈 A traffic simulator where cars talk to each other to avoid collisions.
+<a href="https://github.com/pterodactylstfw/7WondersDuel"><img src="assets/7wonders.png" alt="7 Wonders Duel with four wonders to choose from at the start of a game"></a><br>
+<a href="https://github.com/pterodactylstfw/7WondersDuel"><b>7 Wonders Duel</b></a><br>
+The board game in modern C++ and Qt, with an AI opponent and multiplayer.
 </td>
 </tr>
 </table>
 
-More: [OctaCare](https://github.com/pterodactylstfw/OctaCare) schedules hospital operating rooms, [DocuMentor](https://github.com/pterodactylstfw/DocuMentor) 🥈 checks course documents with AI, and [7 Wonders Duel](https://github.com/pterodactylstfw/7WondersDuel) is the board game in C++ and Qt.
+🥈 **Hackathon projects**, both 2nd place: [V2X Intersection Safety Agent](https://github.com/pterodactylstfw/V2X-Intersection-Safety-Agent), a traffic simulator where cars talk to each other to avoid collisions, and [DocuMentor](https://github.com/pterodactylstfw/DocuMentor), which checks course documents with AI.
 
 ### 📫 Connect with me
 
