@@ -5,7 +5,7 @@
 
 ## Hi there 👋
 
-I'm Raul, and I work mostly in Java, TypeScript, C++, C# and Swift. Most of these projects were built with teammates.
+Hey, I'm Raul! I'm currently studying machine learning and AI, two fields I'm really passionate about. I learn best by building, so here are a few projects I've worked on.
 
 ### 🔭 Featured projects
 
