@@ -3,9 +3,17 @@
 <img src="assets/nyan2-light.svg" alt="Raul Constantin. Applied Computer Science Student @ UniTBv. Always learning and building." width="100%">
 </picture>
 
-## Hi there 👋
+<h2 align="center">Hi, I'm Raul 👋</h2>
 
-Hey, I'm Raul! I'm currently studying machine learning and AI, two fields I'm really passionate about. I learn best by building, so here are a few projects I've worked on.
+<p align="center">
+I'm studying machine learning and AI, and I learn best by building things.<br>
+Here are a few I've worked on.
+</p>
+
+<p align="center">
+<a href="https://www.linkedin.com/in/raul-nicolae-constantin-609262277"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+<a href="mailto:constantin.raul10@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+</p>
 
 ### 🔭 Featured projects
 
@@ -35,14 +43,26 @@ The board game in modern C++ and Qt, with an AI opponent and multiplayer.
 <a href="https://github.com/pterodactylstfw/DocuMentor">DocuMentor</a>: checks course documents with AI
 </p>
 
-### 📫 Connect with me
+<h3 align="center">🛠️ Languages and tools</h3>
 
-<a href="https://www.linkedin.com/in/raul-nicolae-constantin-609262277"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn"></a>
-<a href="mailto:constantin.raul10@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" alt="Email: constantin.raul10@gmail.com"></a>
-
-### 🛠️ Languages and Tools
-
-<img src="https://skillicons.dev/icons?i=java,spring,ts,angular,cpp,qt,cmake,cs,dotnet,py,fastapi,swift,kotlin,postgres,docker,rabbitmq,githubactions,git" alt="Java, Spring, TypeScript, Angular, C++, Qt, CMake, C#, .NET, Python, FastAPI, Swift, Kotlin, PostgreSQL, Docker, RabbitMQ, GitHub Actions, Git">
+<table align="center">
+<tr>
+<td><b>Backend</b></td>
+<td><img height="36" src="https://skillicons.dev/icons?i=java,spring,cs,dotnet,py,fastapi" alt="Java, Spring, C#, .NET, Python, FastAPI"></td>
+</tr>
+<tr>
+<td><b>Web</b></td>
+<td><img height="36" src="https://skillicons.dev/icons?i=ts,angular" alt="TypeScript, Angular"></td>
+</tr>
+<tr>
+<td><b>Desktop and mobile</b></td>
+<td><img height="36" src="https://skillicons.dev/icons?i=cpp,qt,cmake,swift,kotlin" alt="C++, Qt, CMake, Swift, Kotlin"></td>
+</tr>
+<tr>
+<td><b>Data and DevOps</b></td>
+<td><img height="36" src="https://skillicons.dev/icons?i=postgres,rabbitmq,docker,githubactions,git" alt="PostgreSQL, RabbitMQ, Docker, GitHub Actions, Git"></td>
+</tr>
+</table>
 
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pterodactylstfw/pterodactylstfw/output/snake-dark.svg">
