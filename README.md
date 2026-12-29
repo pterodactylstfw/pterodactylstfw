@@ -31,7 +31,7 @@ The board game in modern C++ and Qt, with an AI opponent and multiplayer.
 
 <p align="center">
 🥈 <b>Hackathon projects</b>, both 2nd place<br>
-<a href="https://github.com/pterodactylstfw/V2X-Intersection-Safety-Agent">V2X Intersection Safety Agent</a>: a traffic simulator where cars talk to each other to avoid collisions<br>
+<a href="https://github.com/pterodactylstfw/V2X-Intersection-Safety-Agent">V2X Intersection Safety Agent</a>: cars that talk to each other to avoid collisions<br>
 <a href="https://github.com/pterodactylstfw/DocuMentor">DocuMentor</a>: checks course documents with AI
 </p>
 
