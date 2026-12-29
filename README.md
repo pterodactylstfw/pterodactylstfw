@@ -12,24 +12,28 @@ Hey, I'm Raul! I'm currently studying machine learning and AI, two fields I'm re
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://github.com/pterodactylstfw/Waystation"><img src="assets/waystation-mockup.png" alt="Waystation running on a MacBook, with its library of converted Safari extensions"></a><br>
+<a href="https://github.com/pterodactylstfw/Waystation"><img src="assets/waystation-wide.png" alt="Waystation running on a MacBook, with its library of converted Safari extensions"></a><br>
 <a href="https://github.com/pterodactylstfw/Waystation"><b>Waystation</b></a><br>
 A macOS app that brings Chrome Web Store extensions to Safari in one click.
 </td>
 <td width="33%" valign="top">
-<a href="https://github.com/pterodactylstfw/FleetOps"><img src="assets/fleetops-dark.png" alt="FleetOps in dark mode, with a ride planned across Brașov"></a><br>
+<a href="https://github.com/pterodactylstfw/FleetOps"><img src="assets/fleetops-window.png" alt="FleetOps in dark mode, with a ride planned across Brașov"></a><br>
 <a href="https://github.com/pterodactylstfw/FleetOps"><b>FleetOps</b></a><br>
 Ride booking and fleet management, with its own C++ routing engine.
 </td>
 <td width="33%" valign="top">
-<a href="https://github.com/pterodactylstfw/7WondersDuel"><img src="assets/7wonders-title.png" alt="7 Wonders Duel title over a caravan passing the pyramids at sunset"></a><br>
+<a href="https://github.com/pterodactylstfw/7WondersDuel"><img src="assets/7wonders-wide.png" alt="7 Wonders Duel title over a caravan passing the pyramids at sunset"></a><br>
 <a href="https://github.com/pterodactylstfw/7WondersDuel"><b>7 Wonders Duel</b></a><br>
 The board game in modern C++ and Qt, with an AI opponent and multiplayer.
 </td>
 </tr>
 </table>
 
-🥈 **Hackathon projects**, both 2nd place: [V2X Intersection Safety Agent](https://github.com/pterodactylstfw/V2X-Intersection-Safety-Agent), a traffic simulator where cars talk to each other to avoid collisions, and [DocuMentor](https://github.com/pterodactylstfw/DocuMentor), which checks course documents with AI.
+<p align="center">
+🥈 <b>Hackathon projects</b>, both 2nd place<br>
+<a href="https://github.com/pterodactylstfw/V2X-Intersection-Safety-Agent">V2X Intersection Safety Agent</a>: a traffic simulator where cars talk to each other to avoid collisions<br>
+<a href="https://github.com/pterodactylstfw/DocuMentor">DocuMentor</a>: checks course documents with AI
+</p>
 
 ### 📫 Connect with me
 
