@@ -1,6 +1,6 @@
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-<img src="assets/banner-light.svg" alt="Raul Constantin. Full-stack web apps, native macOS tools and the occasional board game." width="100%">
+<source media="(prefers-color-scheme: dark)" srcset="assets/nyan-dark.svg">
+<img src="assets/nyan-light.svg" alt="Raul Constantin. Full-stack web apps, native macOS tools and the occasional board game." width="100%">
 </picture>
 
 ## Hi there 👋
